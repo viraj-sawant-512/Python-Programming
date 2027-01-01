@@ -1,4 +1,5 @@
 #Code to calculate the sum of digits of a number
+#Concept: Loops
 number = int(input("Enter a number: "))
 
 total = 0
