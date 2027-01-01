@@ -21,8 +21,8 @@ My goal is to strengthen my programming fundamentals, improve logical thinking a
 
 ## 📚 Learning Roadmap
 
-- [x] Python Basics
-- [x] Strings and Conditional Statements
+- [ ] Python Basics
+- [ ] Strings and Conditional Statements
 - [ ] Loops
 - [ ] Lists, Tuples and Sets
 - [ ] Dictionaries
